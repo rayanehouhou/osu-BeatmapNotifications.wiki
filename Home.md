@@ -7,7 +7,8 @@ Be able to see new qualified, ranked and loved maps at the date that the individ
 https://github.com/heyimstat/osu-BeatmapNotifications
 https://github.com/oamaok/ezpp/tree/master/src/static
 https://developer.chrome.com/apps/first_app
- We expect the actual extension to be an aggregation of HTML, CSS (or SCSS) and JS. The extension seems to be typical web development. For the extension’s purpose to be fulfilled, we need to create a database within a server that the extension would be able to pull data from. This database (mySQL) would be created and updated thanks to osu!api pull requests (in the format : https://osu.ppy.sh/api/get_beatmaps?since=2018-07-18&k=keyredacted ) and the data would be filtered with the use of PHP UI and UX will be wireframed and prototyped before coding the HTML/CSS/JS part. The proof of concept (database based on osu!api) is necessary before engaging in any relevant designing
+
+We expect the actual extension to be an aggregation of HTML, CSS (or SCSS) and JS. The extension seems to be typical web development. For the extension’s purpose to be fulfilled, we need to create a database within a server that the extension would be able to pull data from. This database (mySQL) would be created and updated thanks to osu!api pull requests (in the format : https://osu.ppy.sh/api/get_beatmaps?since=2018-07-18&k=keyredacted ) and the data would be filtered with the use of PHP UI and UX will be wireframed and prototyped before coding the HTML/CSS/JS part. The proof of concept (database based on osu!api) is necessary before engaging in any relevant designing
 
 # What are features that are expected to happen within the first version of the published extension?
 
