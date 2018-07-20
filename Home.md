@@ -8,7 +8,13 @@ https://github.com/heyimstat/osu-BeatmapNotifications https://github.com/oamaok/
 
 # What are features that are expected to happen within the first version of the published extension?
 
-## We expect the end user to be able to: See the current date’s beatmaps (UTC 00:01 to UTC 23:59) Be able to switch through qualified, loved and ranked on the extensions main page Receive notifications upon qual/love/ranking What are features that are expected to happen within further development of the extension? See past dates beatmaps (on a weekly basis for database load purposes?) Be able to filter notifications (ex: only get notifications for Sotarks)
+## We expect the end user to be able to: 
+* See the current date’s beatmaps (UTC 00:01 to UTC 23:59)
+* Be able to switch through qualified, loved and ranked on the extensions main page
+* Receive notifications upon qual/love/ranking
+## What are features that are expected to happen within further development of the extension? 
+* See past dates beatmaps (on a weekly basis for database load purposes?)
+* Be able to filter notifications (ex: only get notifications for Sotarks)
 
 # Future of the project
 
